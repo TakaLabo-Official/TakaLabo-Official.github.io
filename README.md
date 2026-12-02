@@ -7,4 +7,5 @@
 - [情報の削除・お問い合わせ](lamb-reader/deletion.html)
 
 Taka Laboは自作部分の著作権その他の権利を保持します。
+Copyright © 2026 Taka Labo.
 書体の第三者ライセンスはlamb-reader/assets/font-LICENSE.txtをご確認ください。
